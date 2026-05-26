@@ -1,0 +1,179 @@
+{
+  "ticker": "META",
+  "discovered_at": "2026-05-26T10:52:12",
+  "model": "gpt-4o-mini",
+  "topics": [
+    {
+      "name": "AI Integration",
+      "description": "The incorporation of AI technologies across Meta's products and services, enhancing user experience and operational efficiency.",
+      "example_keywords": [
+        "meta ai",
+        "llama",
+        "ai-driven"
+      ]
+    },
+    {
+      "name": "User Growth Metrics",
+      "description": "Statistics and trends related to the growth of user engagement across Meta's platforms, including daily and monthly active users.",
+      "example_keywords": [
+        "daily actives",
+        "monthly actives",
+        "user engagement"
+      ]
+    },
+    {
+      "name": "Reality Labs Developments",
+      "description": "Updates and performance metrics related to Meta's Reality Labs segment, focusing on augmented and virtual reality products.",
+      "example_keywords": [
+        "quest headsets",
+        "ai glasses",
+        "reality labs"
+      ]
+    },
+    {
+      "name": "Advertising Performance",
+      "description": "Insights into the performance of Meta's advertising business, including revenue growth, ad impressions, and pricing dynamics.",
+      "example_keywords": [
+        "ad revenue",
+        "impressions",
+        "advertiser demand"
+      ]
+    },
+    {
+      "name": "Product Innovations",
+      "description": "New product launches and enhancements across Meta's platforms, including features and capabilities that drive user engagement.",
+      "example_keywords": [
+        "threads",
+        "reels",
+        "vibes"
+      ]
+    },
+    {
+      "name": "Infrastructure Investments",
+      "description": "Details on Meta's capital expenditures and investments in infrastructure to support AI and product development.",
+      "example_keywords": [
+        "data centers",
+        "servers",
+        "infrastructure costs"
+      ]
+    },
+    {
+      "name": "Market Positioning",
+      "description": "Meta's strategic positioning in the market relative to competitors, including insights on user demographics and market share.",
+      "example_keywords": [
+        "market share",
+        "competitive dynamics",
+        "user demographics"
+      ]
+    },
+    {
+      "name": "Regulatory and Compliance Efforts",
+      "description": "Meta's initiatives and challenges related to regulatory compliance and legal matters affecting its operations.",
+      "example_keywords": [
+        "regulation",
+        "compliance",
+        "legal expenses"
+      ]
+    },
+    {
+      "name": "Content Recommendation Systems",
+      "description": "Advancements and performance of Meta's content recommendation algorithms that enhance user experience across its platforms.",
+      "example_keywords": [
+        "recommendation systems",
+        "content personalization",
+        "algorithm improvements"
+      ]
+    },
+    {
+      "name": "Monetization Strategies",
+      "description": "Approaches and tactics employed by Meta to monetize its platforms and services effectively.",
+      "example_keywords": [
+        "monetization",
+        "business messaging",
+        "paid subscriptions"
+      ]
+    },
+    {
+      "name": "Consumer Electronics Trends",
+      "description": "Trends and performance metrics related to Meta's consumer electronics products, particularly in the AI glasses segment.",
+      "example_keywords": [
+        "ray-ban meta glasses",
+        "consumer electronics",
+        "sales growth"
+      ]
+    },
+    {
+      "name": "Guidance / Outlook",
+      "description": "Universal topic: Guidance / Outlook.",
+      "example_keywords": []
+    },
+    {
+      "name": "Margins / Profitability",
+      "description": "Universal topic: Margins / Profitability.",
+      "example_keywords": []
+    },
+    {
+      "name": "Capital Allocation",
+      "description": "Universal topic: Capital Allocation.",
+      "example_keywords": []
+    },
+    {
+      "name": "Macro / Demand",
+      "description": "Universal topic: Macro / Demand.",
+      "example_keywords": []
+    },
+    {
+      "name": "Regulation / Geopolitics",
+      "description": "Universal topic: Regulation / Geopolitics.",
+      "example_keywords": []
+    },
+    {
+      "name": "Other",
+      "description": "Universal topic: Other.",
+      "example_keywords": []
+    }
+  ],
+  "universal_topics": [
+    "Guidance / Outlook",
+    "Margins / Profitability",
+    "Capital Allocation",
+    "Macro / Demand",
+    "Regulation / Geopolitics",
+    "Other"
+  ],
+  "short_turn_keywords": [
+    "meta ai",
+    "llama",
+    "ai-driven",
+    "daily actives",
+    "monthly actives",
+    "user engagement",
+    "quest headsets",
+    "ai glasses",
+    "reality labs",
+    "ad revenue",
+    "impressions",
+    "advertiser demand",
+    "threads",
+    "reels",
+    "vibes",
+    "data centers",
+    "servers",
+    "infrastructure costs",
+    "market share",
+    "competitive dynamics",
+    "user demographics",
+    "regulation",
+    "compliance",
+    "legal expenses",
+    "recommendation systems",
+    "content personalization",
+    "algorithm improvements",
+    "monetization",
+    "business messaging",
+    "paid subscriptions",
+    "ray-ban meta glasses",
+    "consumer electronics",
+    "sales growth"
+  ]
+}

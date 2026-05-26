@@ -1,0 +1,179 @@
+{
+  "ticker": "AMZN",
+  "discovered_at": "2026-05-26T10:38:41",
+  "model": "gpt-4o-mini",
+  "topics": [
+    {
+      "name": "AWS Growth and Trends",
+      "description": "Discussion around the growth rates, trends, and strategic initiatives of Amazon Web Services (AWS), including customer adoption and service offerings.",
+      "example_keywords": [
+        "aws growth",
+        "cloud services",
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "Generative AI Initiatives",
+      "description": "Updates on Amazon's advancements and offerings in generative AI, including tools like SageMaker and Bedrock, and their impact on customer experiences.",
+      "example_keywords": [
+        "generative ai",
+        "sagemaker",
+        "bedrock"
+      ]
+    },
+    {
+      "name": "E-commerce Store Performance",
+      "description": "Insights into the performance of Amazon's e-commerce stores, including revenue growth, selection expansion, and customer engagement strategies.",
+      "example_keywords": [
+        "store revenue",
+        "selection growth",
+        "customer engagement"
+      ]
+    },
+    {
+      "name": "Delivery Speed and Logistics",
+      "description": "Focus on improvements in delivery speed, logistics strategies, and their effects on customer satisfaction and sales.",
+      "example_keywords": [
+        "delivery speed",
+        "logistics",
+        "same-day delivery"
+      ]
+    },
+    {
+      "name": "Advertising Revenue Growth",
+      "description": "Discussion on the growth of Amazon's advertising business, including sponsored products and new advertising initiatives.",
+      "example_keywords": [
+        "advertising revenue",
+        "sponsored products",
+        "ad tech"
+      ]
+    },
+    {
+      "name": "Third-Party Seller Dynamics",
+      "description": "Updates on the performance and strategies related to third-party sellers on Amazon's platform, including fee structures and seller growth.",
+      "example_keywords": [
+        "third-party sellers",
+        "seller fees",
+        "marketplace growth"
+      ]
+    },
+    {
+      "name": "Customer Experience Innovations",
+      "description": "Innovations and enhancements aimed at improving the overall customer experience across Amazon's services and platforms.",
+      "example_keywords": [
+        "customer experience",
+        "innovations",
+        "user interface"
+      ]
+    },
+    {
+      "name": "Cost Management and Efficiency",
+      "description": "Strategies and initiatives focused on managing costs and improving operational efficiency within Amazon's various business segments.",
+      "example_keywords": [
+        "cost management",
+        "operational efficiency",
+        "supply chain"
+      ]
+    },
+    {
+      "name": "Prime Membership Enhancements",
+      "description": "Updates on new benefits and features added to the Amazon Prime membership program and their impact on customer retention.",
+      "example_keywords": [
+        "prime membership",
+        "benefits",
+        "customer retention"
+      ]
+    },
+    {
+      "name": "Sustainability and Environmental Impact",
+      "description": "Efforts and initiatives aimed at reducing Amazon's carbon footprint and enhancing sustainability across its operations.",
+      "example_keywords": [
+        "sustainability",
+        "carbon impact",
+        "environmental initiatives"
+      ]
+    },
+    {
+      "name": "New Product Launches and Collaborations",
+      "description": "Information on new product offerings, brand collaborations, and partnerships that Amazon is pursuing to enhance its product range.",
+      "example_keywords": [
+        "product launches",
+        "brand collaborations",
+        "new offerings"
+      ]
+    },
+    {
+      "name": "Guidance / Outlook",
+      "description": "Universal topic: Guidance / Outlook.",
+      "example_keywords": []
+    },
+    {
+      "name": "Margins / Profitability",
+      "description": "Universal topic: Margins / Profitability.",
+      "example_keywords": []
+    },
+    {
+      "name": "Capital Allocation",
+      "description": "Universal topic: Capital Allocation.",
+      "example_keywords": []
+    },
+    {
+      "name": "Macro / Demand",
+      "description": "Universal topic: Macro / Demand.",
+      "example_keywords": []
+    },
+    {
+      "name": "Regulation / Geopolitics",
+      "description": "Universal topic: Regulation / Geopolitics.",
+      "example_keywords": []
+    },
+    {
+      "name": "Other",
+      "description": "Universal topic: Other.",
+      "example_keywords": []
+    }
+  ],
+  "universal_topics": [
+    "Guidance / Outlook",
+    "Margins / Profitability",
+    "Capital Allocation",
+    "Macro / Demand",
+    "Regulation / Geopolitics",
+    "Other"
+  ],
+  "short_turn_keywords": [
+    "aws growth",
+    "cloud services",
+    "infrastructure",
+    "generative ai",
+    "sagemaker",
+    "bedrock",
+    "store revenue",
+    "selection growth",
+    "customer engagement",
+    "delivery speed",
+    "logistics",
+    "same-day delivery",
+    "advertising revenue",
+    "sponsored products",
+    "ad tech",
+    "third-party sellers",
+    "seller fees",
+    "marketplace growth",
+    "customer experience",
+    "innovations",
+    "user interface",
+    "cost management",
+    "operational efficiency",
+    "supply chain",
+    "prime membership",
+    "benefits",
+    "customer retention",
+    "sustainability",
+    "carbon impact",
+    "environmental initiatives",
+    "product launches",
+    "brand collaborations",
+    "new offerings"
+  ]
+}

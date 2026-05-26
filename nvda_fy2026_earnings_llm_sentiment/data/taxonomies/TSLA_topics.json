@@ -1,0 +1,178 @@
+{
+  "ticker": "TSLA",
+  "discovered_at": "2026-05-26T11:21:58",
+  "model": "gpt-4o-mini",
+  "topics": [
+    {
+      "name": "Autonomy and Full Self-Driving (FSD)",
+      "description": "Discussions around the development, deployment, and improvements of Tesla's autonomous driving technology and Full Self-Driving features.",
+      "example_keywords": [
+        "fsd",
+        "autonomous driving",
+        "self-driving"
+      ]
+    },
+    {
+      "name": "Energy Storage Solutions",
+      "description": "Updates on Tesla's energy storage products, including Megapack and Powerwall, and their deployment and profitability.",
+      "example_keywords": [
+        "megapack",
+        "powerwall",
+        "energy storage"
+      ]
+    },
+    {
+      "name": "Robotaxi Service",
+      "description": "Details regarding the launch and expansion of Tesla's autonomous ride-hailing service, including regulatory challenges and service area growth.",
+      "example_keywords": [
+        "robotaxi",
+        "autonomous ride-hailing",
+        "ride-sharing"
+      ]
+    },
+    {
+      "name": "Model Lineup and Production Updates",
+      "description": "Information on Tesla's vehicle models, including production ramp-ups, new model launches, and updates on existing models.",
+      "example_keywords": [
+        "model y",
+        "model 3",
+        "cybertruck"
+      ]
+    },
+    {
+      "name": "4680 Battery Cell Production",
+      "description": "Updates on the production and performance of Tesla's 4680 battery cells and their impact on vehicle cost and efficiency.",
+      "example_keywords": [
+        "4680 cells",
+        "battery production",
+        "cost reduction"
+      ]
+    },
+    {
+      "name": "AI and Compute Infrastructure",
+      "description": "Discussions on Tesla's investments in AI technology and computing infrastructure to support autonomous driving and other initiatives.",
+      "example_keywords": [
+        "ai training",
+        "compute capacity",
+        "neural networks"
+      ]
+    },
+    {
+      "name": "Regulatory Challenges",
+      "description": "Insights into the regulatory landscape affecting Tesla's operations, particularly regarding FSD approvals and emissions standards.",
+      "example_keywords": [
+        "regulatory approval",
+        "emissions standards",
+        "compliance"
+      ]
+    },
+    {
+      "name": "Cost Management and Efficiency Initiatives",
+      "description": "Strategies and actions taken by Tesla to manage costs and improve operational efficiency across its business segments.",
+      "example_keywords": [
+        "cost reduction",
+        "efficiency",
+        "operational improvements"
+      ]
+    },
+    {
+      "name": "Market Demand and Sales Strategies",
+      "description": "Tactics employed by Tesla to drive demand for its vehicles and energy products, including pricing strategies and promotional offers.",
+      "example_keywords": [
+        "demand generation",
+        "sales strategy",
+        "pricing"
+      ]
+    },
+    {
+      "name": "Optimus Robot Development",
+      "description": "Updates on the development and production plans for Tesla's humanoid robot, Optimus, and its potential applications.",
+      "example_keywords": [
+        "optimus",
+        "humanoid robot",
+        "robot production"
+      ]
+    },
+    {
+      "name": "Global Expansion and Market Penetration",
+      "description": "Tesla's efforts to expand its market presence in various regions, including new product launches and sales performance in international markets.",
+      "example_keywords": [
+        "global expansion",
+        "international markets",
+        "sales performance"
+      ]
+    },
+    {
+      "name": "Guidance / Outlook",
+      "description": "Universal topic: Guidance / Outlook.",
+      "example_keywords": []
+    },
+    {
+      "name": "Margins / Profitability",
+      "description": "Universal topic: Margins / Profitability.",
+      "example_keywords": []
+    },
+    {
+      "name": "Capital Allocation",
+      "description": "Universal topic: Capital Allocation.",
+      "example_keywords": []
+    },
+    {
+      "name": "Macro / Demand",
+      "description": "Universal topic: Macro / Demand.",
+      "example_keywords": []
+    },
+    {
+      "name": "Regulation / Geopolitics",
+      "description": "Universal topic: Regulation / Geopolitics.",
+      "example_keywords": []
+    },
+    {
+      "name": "Other",
+      "description": "Universal topic: Other.",
+      "example_keywords": []
+    }
+  ],
+  "universal_topics": [
+    "Guidance / Outlook",
+    "Margins / Profitability",
+    "Capital Allocation",
+    "Macro / Demand",
+    "Regulation / Geopolitics",
+    "Other"
+  ],
+  "short_turn_keywords": [
+    "fsd",
+    "autonomous driving",
+    "self-driving",
+    "megapack",
+    "powerwall",
+    "energy storage",
+    "robotaxi",
+    "autonomous ride-hailing",
+    "ride-sharing",
+    "model y",
+    "model 3",
+    "cybertruck",
+    "4680 cells",
+    "battery production",
+    "cost reduction",
+    "ai training",
+    "compute capacity",
+    "neural networks",
+    "regulatory approval",
+    "emissions standards",
+    "compliance",
+    "efficiency",
+    "operational improvements",
+    "demand generation",
+    "sales strategy",
+    "pricing",
+    "optimus",
+    "humanoid robot",
+    "robot production",
+    "global expansion",
+    "international markets",
+    "sales performance"
+  ]
+}

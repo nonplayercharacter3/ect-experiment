@@ -1,0 +1,201 @@
+{
+  "ticker": "GOOGL",
+  "discovered_at": "2026-05-26T10:44:07",
+  "model": "gpt-4o-mini",
+  "topics": [
+    {
+      "name": "AI Infrastructure",
+      "description": "Discussion around Google's AI-optimized data centers, TPUs, and GPUs that support various AI applications and services.",
+      "example_keywords": [
+        "ai infrastructure",
+        "tpu",
+        "gpu",
+        "data centers"
+      ]
+    },
+    {
+      "name": "Gemini Models",
+      "description": "Updates and performance metrics related to the Gemini family of AI models, including their applications and user engagement.",
+      "example_keywords": [
+        "gemini",
+        "gemini 2.5",
+        "gemini 3",
+        "ai models"
+      ]
+    },
+    {
+      "name": "YouTube Growth",
+      "description": "Insights into YouTube's performance, including advertising revenue, user engagement, and new features for creators.",
+      "example_keywords": [
+        "youtube",
+        "youtube shorts",
+        "advertising revenue",
+        "creator tools"
+      ]
+    },
+    {
+      "name": "Google Cloud Expansion",
+      "description": "Details on the growth of Google Cloud services, including customer acquisition, revenue growth, and AI product offerings.",
+      "example_keywords": [
+        "google cloud",
+        "gcp",
+        "cloud services",
+        "ai products"
+      ]
+    },
+    {
+      "name": "Search Innovations",
+      "description": "Enhancements and new features in Google Search, particularly those driven by AI, such as AI overviews and multimodal search.",
+      "example_keywords": [
+        "search",
+        "ai overviews",
+        "multimodal search",
+        "circle to search"
+      ]
+    },
+    {
+      "name": "Waymo Developments",
+      "description": "Updates on Waymo's autonomous vehicle services, expansion into new markets, and operational milestones.",
+      "example_keywords": [
+        "waymo",
+        "autonomous vehicles",
+        "service expansion",
+        "rider experience"
+      ]
+    },
+    {
+      "name": "AI in Advertising",
+      "description": "The impact of AI on advertising strategies, including new tools and enhancements for advertisers to reach customers.",
+      "example_keywords": [
+        "ai advertising",
+        "advertiser tools",
+        "ad quality",
+        "ai user experiences"
+      ]
+    },
+    {
+      "name": "Subscription Services",
+      "description": "Performance and growth metrics related to subscription offerings like Google One and YouTube Premium.",
+      "example_keywords": [
+        "subscriptions",
+        "google one",
+        "youtube premium",
+        "paid subscribers"
+      ]
+    },
+    {
+      "name": "AI Agent Ecosystem",
+      "description": "Development and deployment of AI agents across various Google products and services, enhancing user experience.",
+      "example_keywords": [
+        "ai agents",
+        "agentspace",
+        "enterprise ai",
+        "automation"
+      ]
+    },
+    {
+      "name": "Quantum Computing Advances",
+      "description": "Progress and breakthroughs in Google's quantum computing initiatives and their implications for future technology.",
+      "example_keywords": [
+        "quantum computing",
+        "willow chip",
+        "quantum breakthroughs",
+        "quantum applications"
+      ]
+    },
+    {
+      "name": "Consumer Engagement",
+      "description": "Trends and metrics related to user engagement across Google's platforms, particularly among younger demographics.",
+      "example_keywords": [
+        "user engagement",
+        "consumer behavior",
+        "younger users",
+        "active users"
+      ]
+    },
+    {
+      "name": "Guidance / Outlook",
+      "description": "Universal topic: Guidance / Outlook.",
+      "example_keywords": []
+    },
+    {
+      "name": "Margins / Profitability",
+      "description": "Universal topic: Margins / Profitability.",
+      "example_keywords": []
+    },
+    {
+      "name": "Capital Allocation",
+      "description": "Universal topic: Capital Allocation.",
+      "example_keywords": []
+    },
+    {
+      "name": "Macro / Demand",
+      "description": "Universal topic: Macro / Demand.",
+      "example_keywords": []
+    },
+    {
+      "name": "Regulation / Geopolitics",
+      "description": "Universal topic: Regulation / Geopolitics.",
+      "example_keywords": []
+    },
+    {
+      "name": "Other",
+      "description": "Universal topic: Other.",
+      "example_keywords": []
+    }
+  ],
+  "universal_topics": [
+    "Guidance / Outlook",
+    "Margins / Profitability",
+    "Capital Allocation",
+    "Macro / Demand",
+    "Regulation / Geopolitics",
+    "Other"
+  ],
+  "short_turn_keywords": [
+    "ai infrastructure",
+    "tpu",
+    "gpu",
+    "data centers",
+    "gemini",
+    "gemini 2.5",
+    "gemini 3",
+    "ai models",
+    "youtube",
+    "youtube shorts",
+    "advertising revenue",
+    "creator tools",
+    "google cloud",
+    "gcp",
+    "cloud services",
+    "ai products",
+    "search",
+    "ai overviews",
+    "multimodal search",
+    "circle to search",
+    "waymo",
+    "autonomous vehicles",
+    "service expansion",
+    "rider experience",
+    "ai advertising",
+    "advertiser tools",
+    "ad quality",
+    "ai user experiences",
+    "subscriptions",
+    "google one",
+    "youtube premium",
+    "paid subscribers",
+    "ai agents",
+    "agentspace",
+    "enterprise ai",
+    "automation",
+    "quantum computing",
+    "willow chip",
+    "quantum breakthroughs",
+    "quantum applications",
+    "user engagement",
+    "consumer behavior",
+    "younger users",
+    "active users"
+  ]
+}

@@ -1,0 +1,23 @@
+# API keys and local secrets
+.env
+openai_key.txt
+
+# Pipeline outputs (regenerate by running the scripts)
+data/*.parquet
+data/*.csv
+data/*.bak_*
+data/cache/*.csv
+outputs/*.csv
+outputs/*.png
+outputs/*.txt
+outputs/*.md
+
+# Keep the source raw_texts checked in (small, useful)
+!data/raw_texts/*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

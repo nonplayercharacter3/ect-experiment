@@ -1,0 +1,28 @@
+# API keys and secrets
+.env
+openai_key.txt
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Pipeline outputs (regenerate by running the scripts)
+nvda_fy2026_earnings_llm_sentiment/data/cache/*.csv
+nvda_fy2026_earnings_llm_sentiment/data/**/*.parquet
+nvda_fy2026_earnings_llm_sentiment/data/**/*.bak_*
+nvda_fy2026_earnings_llm_sentiment/outputs/**/*.csv
+nvda_fy2026_earnings_llm_sentiment/outputs/**/*.png
+nvda_fy2026_earnings_llm_sentiment/outputs/**/*.txt
+nvda_fy2026_earnings_llm_sentiment/outputs/**/*.md
+
+# Keep raw transcripts checked in
+!nvda_fy2026_earnings_llm_sentiment/data/raw_transcripts/**
+
+# macOS
+.DS_Store

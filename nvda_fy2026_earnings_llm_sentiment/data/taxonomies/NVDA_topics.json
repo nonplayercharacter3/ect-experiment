@@ -1,0 +1,176 @@
+{
+  "ticker": "NVDA",
+  "discovered_at": "2026-05-26T11:16:55",
+  "model": "gpt-4o-mini",
+  "topics": [
+    {
+      "name": "Data Center Revenue",
+      "description": "Revenue generated from NVIDIA's data center products, including GPUs and networking solutions, which are critical for AI workloads.",
+      "example_keywords": [
+        "data center",
+        "gpu revenue",
+        "ai workloads"
+      ]
+    },
+    {
+      "name": "Blackwell Architecture",
+      "description": "NVIDIA's latest GPU architecture designed for high-performance AI inference and training, significantly impacting data center operations.",
+      "example_keywords": [
+        "blackwell",
+        "gpu architecture",
+        "ai inference"
+      ]
+    },
+    {
+      "name": "Hopper Architecture",
+      "description": "The previous generation of NVIDIA's GPU architecture that continues to drive significant revenue and performance improvements in AI applications.",
+      "example_keywords": [
+        "hopper",
+        "gpu architecture",
+        "ai applications"
+      ]
+    },
+    {
+      "name": "AI Factory Deployments",
+      "description": "The establishment of AI factories powered by NVIDIA technology, enabling enterprises to scale AI applications and infrastructure.",
+      "example_keywords": [
+        "ai factory",
+        "infrastructure",
+        "enterprise ai"
+      ]
+    },
+    {
+      "name": "Sovereign AI Initiatives",
+      "description": "Government-led projects aimed at building national AI capabilities and infrastructure, often involving partnerships with NVIDIA.",
+      "example_keywords": [
+        "sovereign ai",
+        "government projects",
+        "national infrastructure"
+      ]
+    },
+    {
+      "name": "Networking Solutions",
+      "description": "NVIDIA's networking products, including Spectrum-X and NVLink, which enhance data transfer speeds and efficiency in AI workloads.",
+      "example_keywords": [
+        "networking",
+        "spectrum-x",
+        "nvlink"
+      ]
+    },
+    {
+      "name": "Inference Performance",
+      "description": "The efficiency and speed of NVIDIA's GPUs in executing AI inference tasks, a key metric for AI applications.",
+      "example_keywords": [
+        "inference",
+        "performance",
+        "ai tasks"
+      ]
+    },
+    {
+      "name": "Generative AI Applications",
+      "description": "AI applications that create content or data, leveraging NVIDIA's technology for enhanced performance and capabilities.",
+      "example_keywords": [
+        "generative ai",
+        "content creation",
+        "ai applications"
+      ]
+    },
+    {
+      "name": "Automotive Solutions",
+      "description": "NVIDIA's offerings for the automotive industry, including self-driving technology and AI-powered vehicle systems.",
+      "example_keywords": [
+        "automotive",
+        "self-driving",
+        "ai technology"
+      ]
+    },
+    {
+      "name": "Enterprise AI Adoption",
+      "description": "The integration of NVIDIA's AI technologies into enterprise operations, enhancing productivity and efficiency across various sectors.",
+      "example_keywords": [
+        "enterprise ai",
+        "productivity",
+        "nvidia technology"
+      ]
+    },
+    {
+      "name": "Gaming and AI PCs",
+      "description": "NVIDIA's gaming products and AI-enhanced PCs that leverage GPU technology for improved gaming experiences and AI capabilities.",
+      "example_keywords": [
+        "gaming",
+        "ai pcs",
+        "gpu technology"
+      ]
+    },
+    {
+      "name": "Guidance / Outlook",
+      "description": "Universal topic: Guidance / Outlook.",
+      "example_keywords": []
+    },
+    {
+      "name": "Margins / Profitability",
+      "description": "Universal topic: Margins / Profitability.",
+      "example_keywords": []
+    },
+    {
+      "name": "Capital Allocation",
+      "description": "Universal topic: Capital Allocation.",
+      "example_keywords": []
+    },
+    {
+      "name": "Macro / Demand",
+      "description": "Universal topic: Macro / Demand.",
+      "example_keywords": []
+    },
+    {
+      "name": "Regulation / Geopolitics",
+      "description": "Universal topic: Regulation / Geopolitics.",
+      "example_keywords": []
+    },
+    {
+      "name": "Other",
+      "description": "Universal topic: Other.",
+      "example_keywords": []
+    }
+  ],
+  "universal_topics": [
+    "Guidance / Outlook",
+    "Margins / Profitability",
+    "Capital Allocation",
+    "Macro / Demand",
+    "Regulation / Geopolitics",
+    "Other"
+  ],
+  "short_turn_keywords": [
+    "data center",
+    "gpu revenue",
+    "ai workloads",
+    "blackwell",
+    "gpu architecture",
+    "ai inference",
+    "hopper",
+    "ai applications",
+    "ai factory",
+    "infrastructure",
+    "enterprise ai",
+    "sovereign ai",
+    "government projects",
+    "national infrastructure",
+    "networking",
+    "spectrum-x",
+    "nvlink",
+    "inference",
+    "performance",
+    "ai tasks",
+    "generative ai",
+    "content creation",
+    "automotive",
+    "self-driving",
+    "ai technology",
+    "productivity",
+    "nvidia technology",
+    "gaming",
+    "ai pcs",
+    "gpu technology"
+  ]
+}

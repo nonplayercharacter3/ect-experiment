@@ -1,0 +1,39 @@
+{
+  "_comment": "Speaker name normalization. Keys are lowercased raw names; values are canonical display names. The 'global' map applies to every ticker; per-ticker maps override.",
+  "global": {
+    "operator": "Operator"
+  },
+  "NVDA": {
+    "jen hsun huang": "Jensen Huang",
+    "jen-hsun huang": "Jensen Huang",
+    "jensen h. huang": "Jensen Huang",
+    "colette m. kress": "Colette Kress",
+    "joseph moore": "Joe Moore",
+    "c. j. muse": "CJ Muse",
+    "c.j. muse": "CJ Muse",
+    "stacy a. rasgon": "Stacy Rasgon",
+    "toshiya hari": "Toshiya Hari"
+  },
+  "AAPL": {
+    "timothy d. cook": "Tim Cook",
+    "luca maestri": "Luca Maestri",
+    "kevan parekh": "Kevan Parekh"
+  },
+  "MSFT": {
+    "satya nadella": "Satya Nadella",
+    "amy hood": "Amy Hood"
+  },
+  "GOOGL": {
+    "sundar pichai": "Sundar Pichai",
+    "ruth porat": "Ruth Porat",
+    "anat ashkenazi": "Anat Ashkenazi"
+  },
+  "META": {
+    "mark e. zuckerberg": "Mark Zuckerberg",
+    "susan li": "Susan Li"
+  },
+  "AMZN": {
+    "andrew r. jassy": "Andy Jassy",
+    "brian olsavsky": "Brian Olsavsky"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "ticker": "MSFT",
+  "discovered_at": "2026-05-26T11:09:43",
+  "model": "gpt-4o-mini",
+  "topics": [
+    {
+      "name": "Microsoft Cloud Growth",
+      "description": "Discussion around the revenue growth and performance of Microsoft's cloud services, including Azure and related products.",
+      "example_keywords": [
+        "cloud revenue",
+        "azure growth",
+        "microsoft cloud"
+      ]
+    },
+    {
+      "name": "AI Integration and Development",
+      "description": "Details on the integration of AI technologies across Microsoft products and services, including advancements in AI models and applications.",
+      "example_keywords": [
+        "ai models",
+        "copilot",
+        "ai applications"
+      ]
+    },
+    {
+      "name": "Azure Data Center Expansion",
+      "description": "Updates on the expansion of Azure's data center infrastructure, including new locations and capacity enhancements.",
+      "example_keywords": [
+        "data center",
+        "infrastructure expansion",
+        "azure regions"
+      ]
+    },
+    {
+      "name": "Microsoft 365 Copilot Adoption",
+      "description": "Insights into the adoption and usage of Microsoft 365 Copilot among enterprise customers and its impact on productivity.",
+      "example_keywords": [
+        "copilot adoption",
+        "microsoft 365",
+        "enterprise productivity"
+      ]
+    },
+    {
+      "name": "GitHub Copilot Usage",
+      "description": "Trends and statistics regarding the usage of GitHub Copilot among developers and its influence on software development.",
+      "example_keywords": [
+        "github copilot",
+        "developer tools",
+        "coding efficiency"
+      ]
+    },
+    {
+      "name": "AI-Driven Business Transformation",
+      "description": "How AI technologies are transforming business processes and applications within organizations using Microsoft products.",
+      "example_keywords": [
+        "business transformation",
+        "ai workflows",
+        "enterprise applications"
+      ]
+    },
+    {
+      "name": "Security Initiatives",
+      "description": "Updates on Microsoft's security measures and initiatives, including the introduction of new security features and products.",
+      "example_keywords": [
+        "security initiatives",
+        "data protection",
+        "security copilot"
+      ]
+    },
+    {
+      "name": "Dynamics 365 Performance",
+      "description": "Performance metrics and customer adoption trends related to Dynamics 365 and its AI capabilities.",
+      "example_keywords": [
+        "dynamics 365",
+        "customer adoption",
+        "ai capabilities"
+      ]
+    },
+    {
+      "name": "Sovereignty and Compliance Solutions",
+      "description": "Discussion on Microsoft's solutions for data sovereignty and compliance, particularly in relation to local regulations.",
+      "example_keywords": [
+        "data sovereignty",
+        "compliance",
+        "local regulations"
+      ]
+    },
+    {
+      "name": "AI in Healthcare",
+      "description": "The application of AI technologies in healthcare settings, including specific use cases and customer success stories.",
+      "example_keywords": [
+        "ai healthcare",
+        "patient encounters",
+        "healthcare solutions"
+      ]
+    },
+    {
+      "name": "Windows 11 and Copilot+ PCs",
+      "description": "Updates on Windows 11, including the introduction of Copilot+ PCs and their features.",
+      "example_keywords": [
+        "windows 11",
+        "copilot+ pcs",
+        "pc features"
+      ]
+    },
+    {
+      "name": "Guidance / Outlook",
+      "description": "Universal topic: Guidance / Outlook.",
+      "example_keywords": []
+    },
+    {
+      "name": "Margins / Profitability",
+      "description": "Universal topic: Margins / Profitability.",
+      "example_keywords": []
+    },
+    {
+      "name": "Capital Allocation",
+      "description": "Universal topic: Capital Allocation.",
+      "example_keywords": []
+    },
+    {
+      "name": "Macro / Demand",
+      "description": "Universal topic: Macro / Demand.",
+      "example_keywords": []
+    },
+    {
+      "name": "Regulation / Geopolitics",
+      "description": "Universal topic: Regulation / Geopolitics.",
+      "example_keywords": []
+    },
+    {
+      "name": "Other",
+      "description": "Universal topic: Other.",
+      "example_keywords": []
+    }
+  ],
+  "universal_topics": [
+    "Guidance / Outlook",
+    "Margins / Profitability",
+    "Capital Allocation",
+    "Macro / Demand",
+    "Regulation / Geopolitics",
+    "Other"
+  ],
+  "short_turn_keywords": [
+    "cloud revenue",
+    "azure growth",
+    "microsoft cloud",
+    "ai models",
+    "copilot",
+    "ai applications",
+    "data center",
+    "infrastructure expansion",
+    "azure regions",
+    "copilot adoption",
+    "microsoft 365",
+    "enterprise productivity",
+    "github copilot",
+    "developer tools",
+    "coding efficiency",
+    "business transformation",
+    "ai workflows",
+    "enterprise applications",
+    "security initiatives",
+    "data protection",
+    "security copilot",
+    "dynamics 365",
+    "customer adoption",
+    "ai capabilities",
+    "data sovereignty",
+    "compliance",
+    "local regulations",
+    "ai healthcare",
+    "patient encounters",
+    "healthcare solutions",
+    "windows 11",
+    "copilot+ pcs",
+    "pc features"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "ticker": "AAPL",
+  "discovered_at": "2026-05-26T10:10:22",
+  "model": "gpt-4o-mini",
+  "topics": [
+    {
+      "name": "Apple Intelligence",
+      "description": "A suite of AI features integrated across Apple devices, enhancing user experience through personalized and private interactions.",
+      "example_keywords": [
+        "ai features",
+        "personal context",
+        "siri"
+      ]
+    },
+    {
+      "name": "iPhone Lineup",
+      "description": "Discussion around the various iPhone models, their features, performance, and sales performance across different markets.",
+      "example_keywords": [
+        "iphone 16",
+        "iphone 17",
+        "upgraders"
+      ]
+    },
+    {
+      "name": "Mac Performance",
+      "description": "Insights into the performance and sales of Mac computers, including new chip releases and user satisfaction.",
+      "example_keywords": [
+        "m4 chip",
+        "macbook air",
+        "mac studio"
+      ]
+    },
+    {
+      "name": "iPad Innovations",
+      "description": "Updates on iPad models, their features, and how they cater to different user segments like students and professionals.",
+      "example_keywords": [
+        "ipad pro",
+        "ipados",
+        "versatility"
+      ]
+    },
+    {
+      "name": "Wearables and Health Features",
+      "description": "Focus on Apple Watch and AirPods, highlighting health-related features and their impact on user wellness.",
+      "example_keywords": [
+        "apple watch series 10",
+        "health notifications",
+        "airpods pro"
+      ]
+    },
+    {
+      "name": "Services Growth",
+      "description": "Performance and expansion of Apple's services segment, including Apple TV+, Apple Music, and App Store.",
+      "example_keywords": [
+        "services revenue",
+        "apple tv+",
+        "subscription growth"
+      ]
+    },
+    {
+      "name": "Retail Expansion",
+      "description": "Updates on Apple's retail strategy, including new store openings and customer engagement initiatives.",
+      "example_keywords": [
+        "new stores",
+        "emerging markets",
+        "customer experience"
+      ]
+    },
+    {
+      "name": "Supply Chain and Manufacturing",
+      "description": "Details on Apple's supply chain strategies, manufacturing commitments, and partnerships to enhance production capabilities.",
+      "example_keywords": [
+        "advanced manufacturing",
+        "silicon supply chain",
+        "u.s. investments"
+      ]
+    },
+    {
+      "name": "Emerging Market Performance",
+      "description": "Insights into Apple's growth and strategies in emerging markets, including specific revenue achievements.",
+      "example_keywords": [
+        "india",
+        "latin america",
+        "market growth"
+      ]
+    },
+    {
+      "name": "Environmental Initiatives",
+      "description": "Apple's commitment to sustainability, including carbon neutrality goals and use of recycled materials.",
+      "example_keywords": [
+        "carbon-neutral",
+        "recycled materials",
+        "environmental impact"
+      ]
+    },
+    {
+      "name": "AI and Machine Learning in Products",
+      "description": "Integration of AI and machine learning technologies in Apple products to enhance user experience and functionality.",
+      "example_keywords": [
+        "ai performance",
+        "machine learning",
+        "personalized features"
+      ]
+    },
+    {
+      "name": "Guidance / Outlook",
+      "description": "Universal topic: Guidance / Outlook.",
+      "example_keywords": []
+    },
+    {
+      "name": "Margins / Profitability",
+      "description": "Universal topic: Margins / Profitability.",
+      "example_keywords": []
+    },
+    {
+      "name": "Capital Allocation",
+      "description": "Universal topic: Capital Allocation.",
+      "example_keywords": []
+    },
+    {
+      "name": "Macro / Demand",
+      "description": "Universal topic: Macro / Demand.",
+      "example_keywords": []
+    },
+    {
+      "name": "Regulation / Geopolitics",
+      "description": "Universal topic: Regulation / Geopolitics.",
+      "example_keywords": []
+    },
+    {
+      "name": "Other",
+      "description": "Universal topic: Other.",
+      "example_keywords": []
+    }
+  ],
+  "universal_topics": [
+    "Guidance / Outlook",
+    "Margins / Profitability",
+    "Capital Allocation",
+    "Macro / Demand",
+    "Regulation / Geopolitics",
+    "Other"
+  ],
+  "short_turn_keywords": [
+    "ai features",
+    "personal context",
+    "siri",
+    "iphone 16",
+    "iphone 17",
+    "upgraders",
+    "m4 chip",
+    "macbook air",
+    "mac studio",
+    "ipad pro",
+    "ipados",
+    "versatility",
+    "apple watch series 10",
+    "health notifications",
+    "airpods pro",
+    "services revenue",
+    "apple tv+",
+    "subscription growth",
+    "new stores",
+    "emerging markets",
+    "customer experience",
+    "advanced manufacturing",
+    "silicon supply chain",
+    "u.s. investments",
+    "india",
+    "latin america",
+    "market growth",
+    "carbon-neutral",
+    "recycled materials",
+    "environmental impact",
+    "ai performance",
+    "machine learning",
+    "personalized features"
+  ]
+}

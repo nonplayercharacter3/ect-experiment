@@ -1,0 +1,13 @@
+{
+  "_comment": "Per-ticker benchmark ETF for excess-return calculation. Default if missing: QQQ.",
+  "NVDA": "SOXX",
+  "AMD": "SOXX",
+  "AVGO": "SOXX",
+  "INTC": "SOXX",
+  "TSM": "SOXX",
+  "AAPL": "QQQ",
+  "MSFT": "QQQ",
+  "GOOGL": "QQQ",
+  "META": "QQQ",
+  "AMZN": "QQQ"
+}
